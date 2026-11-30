@@ -1,0 +1,20 @@
+;
+; BIND data file for local loopback interface
+;
+$TTL	604800
+;A autoridade certificadora do dominio dis
+
+@	IN	SOA	servidor1.disciplinarc2.com.br. root.disciplinarc2.com.br. (
+			      3		; Serial
+			 604800		; Refresh
+			  86400		; Retry
+			2419200		; Expire
+			 604800 )	; Negative Cache TTL
+;servidor de nomes/dns responsavel pelo dominio
+
+@	IN	NS	servidor1.disciplinarc2.com.br.
+;definicao do IP do servidor de nomes/dns 
+@	IN	A	192.168.10.1
+servidor1	IN	A	192.168.10.1
+site1	IN	A	192.169.10.99
+

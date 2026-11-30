@@ -1,0 +1,9 @@
+*.key
+*.pem
+*.csr
+*.srl
+.htpasswd
+id_*
+*.vdi
+*.ova
+*.tgz

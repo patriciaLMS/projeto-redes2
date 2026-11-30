@@ -1,0 +1,26 @@
+//
+// Do any local configuration here
+//
+
+// Consider adding the 1918 zones here, if they are not used in your
+// organization
+//include "/etc/bind/zones.rfc1918";
+
+// DEFINICAO DO DOMINIO
+
+zone "g07rc2.com.br" IN {
+
+	//TIPO DO SERVIDOR
+	type master;
+	
+	//ARQUIVO DE CONF DO DOMINIO
+	file "/etc/bind/db.g07rc2.com.br";
+};
+
+
+zone "16.172.in-addr.arpa" {
+	type master;
+	file "/etc/bind/db.172.16";
+
+};
+

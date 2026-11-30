@@ -1,0 +1,14 @@
+$TTL	604800
+@	IN	SOA	servidor1.g07rc2.com.br admin.g07rc2.com.br. (
+				2	; Serial
+			   604800	; Refresh
+			    86400	; Retry
+			  2419200	; Expire
+			   604800 )	; Negative Cache TTL
+;
+@	IN	NS	servidor1.g07rc2.com.br.
+
+; Registros PTR (IP -> Nome)
+1.0	IN	PTR	servidor1.g07rc2.com.br.
+2.0	IN	PTR	srv-mail.g07rc2.com.br.
+150.0	IN	PTR	cliente.g07rc2.com.br.
