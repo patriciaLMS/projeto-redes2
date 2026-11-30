@@ -248,8 +248,3 @@ capturas/    arquivos .pcap
 .gitignore
 ```
 
-**Nunca versionar** (bloqueado pelo `.gitignore`): `*.key`, `.htpasswd`, `id_*`, `*.pem`, `*.csr`, arquivos do Samba com senhas e quaisquer senhas. Antes de cada commit:
-```
-grep -rIlE "PRIVATE KEY" . ; find . -name "*.key" -o -name ".htpasswd" -o -name "id_*"
-```
-Onde um arquivo de configuração tiver senha, use o marcador `<DEFINIR>`.
