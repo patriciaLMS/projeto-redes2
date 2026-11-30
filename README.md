@@ -1,11 +1,3 @@
-# G07RC2: Infraestrutura de rede integrada
-
-Trabalho de Redes de Computadores 2 (IFSul, Campus Passo Fundo, Bacharelado em Ciência da Computação).
-Organização fictícia com o domínio `g07rc2.com.br`: roteamento/NAT, DHCP, DNS, SSH, Apache (HTTPS), Samba e e-mail (SMTP/IMAP com TLS).
-
-**Integrante:** (nome)
-
----
 
 ## 1. Topologia e plano de endereçamento
 
