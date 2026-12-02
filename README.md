@@ -5,7 +5,7 @@ Diagrama: `docs/topologia.png`.
 
 | Máquina | Hostname | Sistema | Interface | Endereço |
 |---|---|---|---|---|
-| SRV-INFRA | `servidor1` | Debian 12 | `enp0s3` (externa, NAT do VirtualBox) | `10.0.2.15` (via DHCP do VirtualBox) |
+| SRV-INFRA | `servidor1` | Debian 11 | `enp0s3` (externa, NAT do VirtualBox) | `10.0.2.15` (via DHCP do VirtualBox) |
 | | | | `enp0s8` (interna) | `172.16.0.1/16` fixo |
 | SRV-MAIL | `srv-mail` | Debian 13 | `enp0s3` (interna) | `172.16.0.2/16` fixo |
 | CLI-01 | `cliente` | Debian 11 | `enp0s3` (interna) | DHCP, reserva `172.16.0.150` |
